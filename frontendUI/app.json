@@ -1,0 +1,17 @@
+{
+  "domElement": "<ev-charging-game></ev-charging-game>",
+  "name": "EV Charging Game",
+  "description": "EV Charging Station Security Simulation Game - Navigate through 20 charging stations, manage your battery and points while watching out for cyber attacks.",
+  "css": {
+    "width": "100%",
+    "height": "100%",
+    "left": "0px",
+    "top": "0px"
+  },
+  "directive": "evChargingGame",
+  "author": "BeamNG User",
+  "version": "0.1",
+  "category": "General",
+  "isAuxiliary": false,
+  "interactive": "yes"
+}

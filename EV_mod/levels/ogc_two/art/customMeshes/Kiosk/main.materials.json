@@ -1,0 +1,27 @@
+{
+  "black": {
+    "name": "black",
+    "mapTo": "black",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.00391513715,
+          0.00391513715,
+          0.00391513715,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  }
+}

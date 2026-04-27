@@ -1,0 +1,701 @@
+{
+  "class": "PrefabV2",
+  "root": {
+    "class": "SimGroup",
+    "children": [
+      {
+        "internalName": "NewMeshRoad51",
+        "class": "MeshRoad",
+        "position": [
+          5621.52246,
+          -6015.41504,
+          30.2191963
+        ],
+        "bottomMaterial": "asphalt_track",
+        "internalId": "1DC7C761881F8D69",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "track_editor_A_center",
+        "textureLength": 12,
+        "topMaterial": "asphalt_track"
+      },
+      {
+        "internalName": "NewMeshRoad62",
+        "class": "MeshRoad",
+        "position": [
+          5623.40332,
+          -6014.96631,
+          30.2484741
+        ],
+        "bottomMaterial": "BlankWhite",
+        "internalId": "4F0B321A070F3398",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "BlankWhite",
+        "textureLength": 8,
+        "topMaterial": "BlankWhite"
+      },
+      {
+        "internalName": "NewMeshRoad612",
+        "class": "MeshRoad",
+        "position": [
+          5626.44238,
+          -6015.01953,
+          30.2484741
+        ],
+        "bottomMaterial": "BlankWhite",
+        "internalId": "E716EB3BD17FAB7A",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "BlankWhite",
+        "textureLength": 8,
+        "topMaterial": "BlankWhite"
+      },
+      {
+        "internalName": "NewMeshRoad6112",
+        "class": "MeshRoad",
+        "position": [
+          5629.5,
+          -6015.07275,
+          30.2484741
+        ],
+        "bottomMaterial": "BlankWhite",
+        "internalId": "689ADCBE9CD35AE1",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "BlankWhite",
+        "textureLength": 8,
+        "topMaterial": "BlankWhite"
+      },
+      {
+        "internalName": "NewMeshRoad61111",
+        "class": "MeshRoad",
+        "position": [
+          5632.39502,
+          -6015.12305,
+          30.2484741
+        ],
+        "bottomMaterial": "BlankWhite",
+        "internalId": "B2343A637F03AB51",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "BlankWhite",
+        "textureLength": 8,
+        "topMaterial": "BlankWhite"
+      },
+      {
+        "internalName": "NewMeshRoad71",
+        "class": "MeshRoad",
+        "position": [
+          5622.00977,
+          -6018.88135,
+          32.2194901
+        ],
+        "bottomMaterial": "BlankWhite",
+        "internalId": "4D42B0DF77151DFB",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "BlankWhite",
+        "topMaterial": "track_editor_A_border"
+      },
+      {
+        "internalName": "NewMeshRoad81",
+        "class": "MeshRoad",
+        "position": [
+          5632.11768,
+          -6018.69238,
+          30.2207832
+        ],
+        "bottomMaterial": "asphalt_track",
+        "internalId": "2C3024358307AF0A",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "asphalt_track",
+        "topMaterial": "asphalt_track"
+      },
+      {
+        "internalName": "NewMeshRoad91",
+        "class": "MeshRoad",
+        "position": [
+          5624.91016,
+          -6013.58105,
+          32.2204628
+        ],
+        "bottomMaterial": "asphalt_track",
+        "internalId": "C292759C0E89A8CC",
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.99984771,
+          -0.0174524058,
+          0,
+          0.0174524058,
+          0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sideMaterial": "asphalt_track",
+        "topMaterial": "asphalt_track"
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5624.95898,
+          -6009.71582,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.999993026,
+          -0.00355946925,
+          0.00113416533,
+          0.00350817386,
+          0.999094307,
+          0.0424062721,
+          -0.00128408219,
+          -0.0424019955,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5628.05811,
+          -6009.76074,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.999993026,
+          -0.00355946925,
+          0.00113416533,
+          0.00350817386,
+          0.999094307,
+          0.0424062721,
+          -0.00128408219,
+          -0.0424019955,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5628.06543,
+          -6011.62012,
+          30.1977863
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          -0.025533529,
+          -0.999673843,
+          0,
+          0.999673843,
+          -0.025533529,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/levels/west_coast_usa/art/shapes/objects/s_curb.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5624.84473,
+          -6011.56348,
+          30.1977863
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          -0.025533529,
+          -0.999673843,
+          0,
+          0.999673843,
+          -0.025533529,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/levels/west_coast_usa/art/shapes/objects/s_curb.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5632.73242,
+          -6009.90723,
+          30.2225761
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.8387779,
+          0.544473708,
+          0,
+          -0.544473708,
+          0.8387779,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_end.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5632.80078,
+          -6011.43164,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          -0.0287862308,
+          -0.999584973,
+          0.00113416277,
+          0.998687744,
+          -0.0287122671,
+          0.0424062423,
+          -0.0423560739,
+          0.0023533958,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5631.1377,
+          -6009.77441,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.999993026,
+          -0.00355946925,
+          0.00113416533,
+          0.00350817386,
+          0.999094307,
+          0.0424062721,
+          -0.00128408219,
+          -0.0424019955,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5631.18408,
+          -6011.6748,
+          30.1977863
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          -0.025533529,
+          -0.999673843,
+          0,
+          0.999673843,
+          -0.025533529,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/levels/west_coast_usa/art/shapes/objects/s_curb.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5623.08789,
+          -6009.68799,
+          30.1980076
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          -0.99984771,
+          0.0174524058,
+          0,
+          -0.0174524058,
+          -0.99984771,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.617578268,
+          1,
+          1
+        ],
+        "shapeName": "/art/shapes/objects/modular_metal_roof_01/s_sidewalk_hedging.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5621.56348,
+          -6019.03711,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.0283413194,
+          0.999597847,
+          0.00113417953,
+          -0.998700619,
+          0.0282677729,
+          0.0424063206,
+          0.0423572026,
+          -0.00233456446,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5621.58984,
+          -6017.54199,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.0283413194,
+          0.999597847,
+          0.00113417953,
+          -0.998700619,
+          0.0282677729,
+          0.0424063206,
+          0.0423572026,
+          -0.00233456446,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5621.64258,
+          -6014.51855,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.0283413194,
+          0.999597847,
+          0.00113417953,
+          -0.998700619,
+          0.0282677729,
+          0.0424063206,
+          0.0423572026,
+          -0.00233456446,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5621.6958,
+          -6011.46973,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.0283413194,
+          0.999597847,
+          0.00113417953,
+          -0.998700619,
+          0.0282677729,
+          0.0424063206,
+          0.0423572026,
+          -0.00233456446,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5621.82275,
+          -6009.8667,
+          30.2225761
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          -0.848802388,
+          0.528710604,
+          0,
+          -0.528710604,
+          -0.848802388,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_end.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5623.46289,
+          -6009.68994,
+          30.2227135
+        ],
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          0.999993026,
+          -0.00355946925,
+          0.00113416533,
+          0.00350817386,
+          0.999094307,
+          0.0424062721,
+          -0.00128408219,
+          -0.0424019955,
+          0.999099791
+        ],
+        "shapeName": "/art/shapes/objects/italy_guardrails_common_section.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5622.43848,
+          -6015.12695,
+          30.289587
+        ],
+        "annotation": "OBSTACLES",
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          1.00000012,
+          -0.000510141253,
+          0,
+          0.000510141253,
+          1.00000012,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/levels/west_coast_usa/art/shapes/buildings/s_fuel_charger_car_2020.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5631.1543,
+          -6010.48242,
+          30.289587
+        ],
+        "annotation": "OBSTACLES",
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          1.00000012,
+          -0.000510141253,
+          0,
+          0.000510141253,
+          1.00000012,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/levels/west_coast_usa/art/shapes/buildings/s_fuel_charger_car_2020.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5628.03613,
+          -6010.42822,
+          30.289587
+        ],
+        "annotation": "OBSTACLES",
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          1.00000012,
+          -0.000510141253,
+          0,
+          0.000510141253,
+          1.00000012,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/levels/west_coast_usa/art/shapes/buildings/s_fuel_charger_car_2020.dae",
+        "useInstanceRenderData": true
+      },
+      {
+        "internalName": "<No Name>",
+        "class": "TSStatic",
+        "position": [
+          5624.81543,
+          -6010.37207,
+          30.289587
+        ],
+        "annotation": "OBSTACLES",
+        "internalId": "6C68FF95F425A149",
+        "isRenderEnabled": false,
+        "parentId": "0794BFA89ED868D3",
+        "rotationMatrix": [
+          1.00000012,
+          -0.000510141253,
+          0,
+          0.000510141253,
+          1.00000012,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shapeName": "/levels/west_coast_usa/art/shapes/buildings/s_fuel_charger_car_2020.dae",
+        "useInstanceRenderData": true
+      }
+    ],
+    "groupPosition": "0 0 0",
+    "internalId": "0794BFA89ED868D3",
+    "prefab_position": "0.000000 0.000000 0.000000"
+  },
+  "version": 1
+}

@@ -1,0 +1,13 @@
+{
+  "simpleRoad": {
+    "name": "simpleRoad",
+    "mapTo": "simpleRoad",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ]
+  }
+}

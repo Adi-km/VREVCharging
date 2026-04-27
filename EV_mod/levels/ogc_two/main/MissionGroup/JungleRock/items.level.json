@@ -1,0 +1,27 @@
+{"name":"AI_RoadsJR","class":"SimGroup","persistentId":"401d7f5a-9623-44a9-aac4-bc4663e0b8ff","__parent":"JungleRock"}
+{"name":"Abandoned_resortJR","class":"SimGroup","persistentId":"7c3be0c1-fcda-4737-a807-25e1ccf3821b","__parent":"JungleRock"}
+{"name":"Airfield_zoneJR","class":"SimGroup","persistentId":"9a678efe-d976-4acd-b9fd-e6170617f13a","__parent":"JungleRock"}
+{"name":"Asphalt_roadsJR","class":"SimGroup","persistentId":"e4cb9aed-7408-404b-9572-58fc767bc1c6","__parent":"JungleRock"}
+{"name":"Bridges_TunnelsJR","class":"SimGroup","persistentId":"ef27422a-af5b-4453-9743-4451c3d9a043","__parent":"JungleRock"}
+{"name":"Dirt_roadsJR","class":"SimGroup","persistentId":"b6df41ad-fe74-4277-b1b5-1888062156ae","__parent":"JungleRock"}
+{"name":"Dirt_roads_samJR","class":"SimGroup","persistentId":"7a264e8e-4a83-4e25-83f0-cff823370860","__parent":"JungleRock"}
+{"name":"FortressJR","class":"SimGroup","persistentId":"1618daad-5422-4064-b2ba-b126773e2fac","__parent":"JungleRock"}
+{"name":"GuardrailsJR","class":"SimGroup","persistentId":"5cfd2d35-688b-4221-910b-333ec64b210a","__parent":"JungleRock"}
+{"name":"Industrial_zoneJR","class":"SimGroup","persistentId":"e197cfaf-c22b-4524-9ff3-8071cc507cb2","__parent":"JungleRock"}
+{"name":"ObservatoryJR","class":"SimGroup","persistentId":"00c7526d-13ee-4332-8515-57a1c1dccb62","__parent":"JungleRock"}
+{"name":"PortJR","class":"SimGroup","persistentId":"bdcf8f92-db3d-400f-9ff9-12583b8004b1","__parent":"JungleRock"}
+{"name":"StaticsJR","class":"SimGroup","persistentId":"4978f6c7-e4a5-11e7-bbfc-d010411d9a54","__parent":"JungleRock"}
+{"name":"Surrounding_structuresJR","class":"SimGroup","persistentId":"2176af3d-b621-4210-8f85-781d413ce3a7","__parent":"JungleRock"}
+{"name":"VolcanoJR","class":"SimGroup","persistentId":"b3326c6b-c5ae-4c7f-a984-c1dcb391679c","__parent":"JungleRock"}
+{"name":"beachJR","class":"SimGroup","persistentId":"7f7bc556-cfb6-4785-845f-6798cc478b44","__parent":"JungleRock"}
+{"name":"busstopsJR","class":"SimGroup","persistentId":"66d49467-22ec-476e-ad0f-f42e6f17af09","__parent":"JungleRock"}
+{"name":"busstopsmeshesJR","class":"SimGroup","persistentId":"c18e100a-ee06-4129-a69a-d2b5a4dba634","__parent":"JungleRock"}
+{"name":"cliff_rocksJR","class":"SimGroup","persistentId":"419ba298-6482-478c-957a-9a9e8bc0755b","__parent":"JungleRock"}
+{"name":"extrasJR","class":"SimGroup","persistentId":"abfab71f-475e-42d5-bd12-9d0e6a666cda","__parent":"JungleRock"}
+{"name":"lighthouseJR","class":"SimGroup","persistentId":"88031934-233b-4a75-89d0-d63e7f1f9ad9","__parent":"JungleRock"}
+{"name":"particlesJR","class":"SimGroup","persistentId":"496f9fcd-e4a5-11e7-bbfc-d010411d9a54","__parent":"JungleRock"}
+{"name":"pink_spot_coversJR","class":"SimGroup","persistentId":"11d23c44-bcea-4b13-af07-ee7224b4e31a","__parent":"JungleRock"}
+{"name":"rock testJR","class":"SimGroup","persistentId":"20f9ea66-0f41-4ccb-9a04-dd92d8532b1a","__parent":"JungleRock"}
+{"name":"rocksJR","class":"SimGroup","persistentId":"71c5ba86-fa98-4d1e-be34-c98ed21fb160","__parent":"JungleRock"}
+{"name":"rocks_samJR","class":"SimGroup","persistentId":"d09df1c5-9025-448f-b6ea-dfc8116788f3","__parent":"JungleRock"}
+{"name":"tunnelJR","class":"SimGroup","persistentId":"497859fe-e4a5-11e7-bbfc-d010411d9a54","__parent":"JungleRock"}

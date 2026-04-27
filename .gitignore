@@ -1,0 +1,51 @@
+# Python caches and local env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build/runtime artifacts
+*.log
+*.tmp
+*.cache
+
+# Large local media assets (not for GitHub)
+backend/intake_web/*.mp4
+
+# Research/raw datasets and generated analytics (keep local, never publish)
+backend/interaction_logs/
+backend/raw_data/
+backend/rag_index/
+backend/screenshots/
+backend/audio/
+backend/images/
+backend/*.csv
+
+Data Processing/raw_data/
+Data Processing/pre_processed_data/
+Data Processing/inference/outputs/
+Data Processing/scripts/__pycache__/
+
+# EV mod generated data and local state
+EV_mod/ui/modules/apps/EVChargingGame/backend/.env
+EV_mod/ui/modules/apps/EVChargingGame/backend/screenshots/
+EV_mod/ui/modules/apps/EVChargingGame/rag_index/

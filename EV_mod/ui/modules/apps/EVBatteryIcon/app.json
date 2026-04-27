@@ -1,0 +1,20 @@
+{
+  "name": "EV Battery Icon",
+  "author": "EV Project",
+  "version": "1.0",
+  "description": "Live battery icon that listens to dedicated backend charge updates.",
+  "directive": "evBatteryIcon",
+  "domElement": "<ev-battery-icon></ev-battery-icon>",
+  "css": {
+    "width": "120px",
+    "height": "64px",
+    "min-width": "100px",
+    "min-height": "52px",
+    "top": "20px",
+    "right": "20px"
+  },
+  "preserveAspectRatio": false,
+  "category": "Dashboard",
+  "isAuxiliary": false,
+  "interactive": "no"
+}

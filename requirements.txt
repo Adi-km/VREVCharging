@@ -1,0 +1,11 @@
+beamngpy
+numpy
+python-dotenv
+google-genai
+openai
+sentence-transformers
+faiss-cpu
+soundfile
+sounddevice
+Pillow
+selenium

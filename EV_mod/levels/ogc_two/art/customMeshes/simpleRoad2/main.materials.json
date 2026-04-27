@@ -1,0 +1,16 @@
+{
+  "road2mat": {
+    "name": "road2mat",
+    "mapTo": "road2mat",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/levels/ogc_two/art/customMeshes/simpleRoad2/road2tex.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "translucentBlendOp": "None"
+  }
+}

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.0.2 commit date:2023-12-05, commit time:07:41, hash:9be62e85b727</authoring_tool>
+    </contributor>
+    <created>2026-03-05T02:46:43</created>
+    <modified>2026-03-05T02:46:43</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="Cube-effect">
+      <profile_COMMON>
+        <newparam sid="Untitled-surface">
+          <surface type="2D">
+            <init_from>Untitled</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="Untitled-sampler">
+          <sampler2D>
+            <source>Untitled-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="Untitled-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images>
+    <image id="Untitled" name="Untitled">
+      <init_from>Untitled.png</init_from>
+    </image>
+  </library_images>
+  <library_materials>
+    <material id="Cube-material" name="Cube">
+      <instance_effect url="#Cube-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="Cube-mesh" name="Cube">
+      <mesh>
+        <source id="Cube-mesh-positions">
+          <float_array id="Cube-mesh-positions-array" count="54">6 6 1 6 6 -1 6 -6 -1 -6 6 1 -6 6 -1 -6 -6 -1 6 -5.612501 1 6 -6 0.6125013 6 -5.734106 0.9841012 6 -5.844991 0.9317101 6 -5.93171 0.8449911 6 -5.984101 0.7341057 -6 -6 0.6125013 -6 -5.612501 1 -6 -5.984101 0.7341057 -6 -5.93171 0.8449911 -6 -5.844991 0.9317101 -6 -5.734106 0.9841012</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-positions-array" count="18" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube-mesh-normals">
+          <float_array id="Cube-mesh-normals-array" count="45">-1 0 0 0 0 1 0 0 -1 0 -1 0 0 1 0 0 -0.1296383 0.9915614 0 -0.4271957 0.9041593 0 -0.7071101 0.7071036 0 -0.904159 0.4271962 0 -0.9915618 0.1296353 1 0 0 -1 7.63132e-7 0 0 -0.1296396 0.9915612 0 -0.7070997 0.7071139 1 7.63132e-7 0</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-normals-array" count="15" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube-mesh-map-0">
+          <float_array id="Cube-mesh-map-0-array" count="192">0.625 0.008072853 0.625 0.25 0.375 0.25 0.9991871 0.1484123 -5.20334e-4 0.9632867 -5.20334e-4 0.1484123 0.375 0.5 0.125 0.75 0.125 0.5 0.5765627 0.75 0.375 1 0.375 0.75 0.625 0.25 0.375 0.5 0.375 0.25 0.9197353 0.02024531 0.4296712 0.06585317 0.4296712 0.02024531 0.9197353 0.0658518 0.4286125 0.1655768 0.4296712 0.06585317 0.5992791 0.9741869 0.4136838 0.4041504 0.5992791 0.4005953 0.4136838 0.9741869 0.2809186 0.4041504 0.4136838 0.4041504 0.2809181 0.9741869 0.1353191 0.4041504 0.2809186 0.4041504 0.5917632 0.7496687 0.5765627 0.75 0.6230127 0.7444605 0.375 0.25 0.375 0 0.625 0.008072853 0.375 0 0.5765627 0 0.625 0.008072853 0.5765627 0 0.5917632 3.31223e-4 0.6230127 0.005539417 0.5917632 3.31223e-4 0.6056239 0.001422703 0.6230127 0.005539417 0.6056239 0.001422703 0.6164638 0.00322932 0.6230127 0.005539417 0.6230127 0.005539417 0.625 0.008072853 0.5765627 0 0.9991871 0.1484123 0.9991871 0.9632867 -5.20334e-4 0.9632867 0.375 0.5 0.375 0.75 0.125 0.75 0.5765627 0.75 0.5765627 1 0.375 1 0.625 0.25 0.625 0.5 0.375 0.5 0.9197353 0.02024531 0.9197353 0.0658518 0.4296712 0.06585317 0.9197353 0.0658518 0.9197353 0.1655768 0.4286125 0.1655768 0.5992791 0.9741869 0.4136838 0.9741869 0.4136838 0.4041504 0.4136838 0.9741869 0.2809181 0.9741869 0.2809186 0.4041504 0.2809181 0.9741869 0.1353191 0.9741869 0.1353191 0.4041504 0.375 0.75 0.375 0.5 0.625 0.7419271 0.375 0.5 0.625 0.5 0.625 0.7419271 0.625 0.7419271 0.6230127 0.7444605 0.5765627 0.75 0.375 0.75 0.625 0.7419271 0.5765627 0.75 0.6230127 0.7444605 0.6164637 0.7467706 0.6056239 0.7485774 0.6056239 0.7485774 0.5917632 0.7496687 0.6230127 0.7444605</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-map-0-array" count="96" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube-mesh-vertices">
+          <input semantic="POSITION" source="#Cube-mesh-positions"/>
+        </vertices>
+        <triangles material="Cube-material" count="32">
+          <input semantic="VERTEX" source="#Cube-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube-mesh-map-0" offset="2" set="0"/>
+          <p>13 0 0 3 0 1 4 0 2 3 1 3 6 1 4 0 1 5 1 2 6 5 2 7 4 2 8 7 3 9 5 3 10 2 3 11 3 4 12 1 4 13 4 4 14 13 5 15 8 5 16 6 5 17 17 6 18 9 6 19 8 6 20 16 7 21 10 7 22 9 7 23 15 8 24 11 8 25 10 8 26 14 9 27 7 9 28 11 9 29 11 10 30 7 10 31 8 10 32 4 0 33 5 0 34 13 0 35 5 11 36 12 11 37 13 11 38 12 0 39 14 0 40 17 0 41 14 0 42 15 0 43 17 0 44 15 0 45 16 0 46 17 0 47 17 0 48 13 0 49 12 0 50 3 1 51 13 1 52 6 1 53 1 2 54 2 2 55 5 2 56 7 3 57 12 3 58 5 3 59 3 4 60 0 4 61 1 4 62 13 12 63 17 12 64 8 12 65 17 6 66 16 6 67 9 6 68 16 13 69 15 13 70 10 13 71 15 8 72 14 8 73 11 8 74 14 9 75 12 9 76 7 9 77 2 10 78 1 10 79 6 10 80 1 10 81 0 10 82 6 10 83 6 10 84 8 10 85 7 10 86 2 14 87 6 14 88 7 14 89 8 10 90 9 10 91 10 10 92 10 10 93 11 10 94 8 10 95</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="base00" name="base00" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <node id="start01" name="start01" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="Cube" name="Cube" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <instance_geometry url="#Cube-mesh" name="Cube">
+              <bind_material>
+                <technique_common>
+                  <instance_material symbol="Cube-material" target="#Cube-material">
+                    <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+                  </instance_material>
+                </technique_common>
+              </bind_material>
+            </instance_geometry>
+          </node>
+        </node>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

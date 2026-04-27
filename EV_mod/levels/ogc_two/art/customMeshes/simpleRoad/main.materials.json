@@ -1,0 +1,15 @@
+{
+  "Cube": {
+    "name": "Cube",
+    "mapTo": "Cube",
+    "class": "Material",
+    "Stages": [
+      {
+        "colorMap": "/levels/ogc_two/art/customMeshes/simpleRoad/road.color.png"
+      },
+      {},
+      {},
+      {}
+    ]
+  }
+}
